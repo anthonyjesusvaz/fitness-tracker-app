@@ -1,6 +1,8 @@
 # fitness-tracker-app
 agile lab
-registrate
+
+##features
+registration
 log in
 meals
 tracker
